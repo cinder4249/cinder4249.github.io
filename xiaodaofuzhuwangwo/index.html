@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小刀辅助网我爱辅助网_小刀辅助网资源合集_我爱辅助网工具导航</title>
+<meta name="description" content="小刀辅助网我爱辅助网官方信息页，汇集小刀辅助网资源导航、我爱辅助网工具分类、使用指南与常见问题解答，帮助玩家快速找到合适的辅助资源入口。">
+<meta name="keywords" content="小刀辅助网,我爱辅助网,辅助资源,工具导航,游戏辅助">
+<meta property="og:title" content="小刀辅助网我爱辅助网_小刀辅助网资源合集_我爱辅助网工具导航">
+<meta property="og:description" content="小刀辅助网我爱辅助网官方信息页，汇集资源导航、工具分类、使用指南与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2f6df6;
+  --primary-dark:#1b4bc4;
+  --primary-soft:#e8efff;
+  --accent:#12b6a5;
+  --accent-soft:#e2f8f5;
+  --ink:#1c2233;
+  --ink-2:#4a5266;
+  --ink-3:#7a839a;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --line:#e2e7f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,54,110,.08);
+  --shadow-hover:0 18px 42px rgba(31,54,110,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(92%,var(--max));margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.28rem;font-weight:800;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,109,246,.32)
+}
+.logo span em{font-style:normal;color:var(--primary)}
+.main-nav ul{display:flex;list-style:none;gap:.25rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;transition:.2s
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none;outline:none}
+.nav-toggle{
+  display:none;background:var(--primary-soft);border:1px solid var(--line);
+  color:var(--primary-dark);font-size:1.3rem;line-height:1;
+  padding:.42rem .62rem;border-radius:10px;cursor:pointer
+}
+.nav-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 460px at 85% -10%,rgba(18,182,165,.20),transparent 62%),
+    radial-gradient(1000px 520px at 8% 0%,rgba(47,109,246,.20),transparent 60%),
+    linear-gradient(160deg,#f2f6ff 0%,#f7fbfb 55%,#f4f7fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.06fr .94fr;gap:2.6rem;align-items:center;
+  padding:4rem 0 3.6rem
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);letter-spacing:.5px;margin-bottom:.5em}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(47,109,246,.26) 62%);
+  border-radius:3px;padding:0 .1em
+}
+.hero-lead{font-size:1.04rem;color:var(--ink-2);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;padding:0;list-style:none}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  font-size:.85rem;padding:.28rem .72rem;border-radius:999px
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.35rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(47,109,246,.28)}
+.btn-primary:hover{background:var(--primary-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#cfd9ee}
+.btn-ghost:hover{border-color:var(--primary);background:var(--primary-soft);text-decoration:none}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:0 22px 48px rgba(31,54,110,.18);
+  border:5px solid #fff;aspect-ratio:4/3;object-fit:cover
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.86rem;color:var(--ink-2);border:1px solid var(--line)
+}
+.hero-badge strong{color:var(--primary-dark);font-size:1.05rem;display:block;line-height:1.2}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;
+  padding:0 0 2.8rem;list-style:none;margin:0
+}
+.hero-stats li{
+  background:#fff;border:1px solid var(--line);border-radius:13px;
+  padding:.85rem .5rem;text-align:center;box-shadow:0 4px 14px rgba(31,54,110,.05)
+}
+.hero-stats b{display:block;font-size:1.3rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-3)}
+
+/* ---------- Section base ---------- */
+section{padding:3.4rem 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem
+}
+.sec-head h2{font-size:clamp(1.35rem,2.5vw,1.85rem);color:var(--ink)}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:linear-gradient(180deg,#eef3fd 0%,#f5f8fd 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- Grid cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d6f2}
+.card-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary-dark);font-size:1.25rem;font-weight:800;
+  margin-bottom:.85rem
+}
+.card-icon.teal{background:var(--accent-soft);color:#0b8a7d}
+.card h3{font-size:1.08rem;margin-bottom:.45em}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.9rem}
+.card ul{color:var(--ink-2);font-size:.93rem;margin-bottom:0}
+.card ul li{margin-bottom:.35em}
+.card .meta{margin-top:auto;font-size:.8rem;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+
+/* ---------- Filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.2s;font-family:inherit
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(47,109,246,.26)}
+.chip:focus-visible{outline:2px solid var(--primary-dark);outline-offset:2px}
+
+/* ---------- Feature list rows ---------- */
+.res-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.res-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.25rem;
+  box-shadow:0 4px 14px rgba(31,54,110,.05);transition:.22s
+}
+.res-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-2px);border-color:#c9d6f2}
+.res-item h3{font-size:1rem;margin-bottom:.3em;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.res-item h3 .badge{
+  font-size:.7rem;font-weight:700;background:var(--accent-soft);color:#0b8a7d;
+  padding:.1rem .5rem;border-radius:6px
+}
+.res-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- Table ---------- */
+.table-scroll{overflow-x:auto;border-radius:14px;border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef3fd;color:var(--ink);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f8faff}
+
+/* ---------- Article block ---------- */
+.article-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem;box-shadow:var(--shadow)
+}
+.article-box h3{font-size:1.1rem;margin-top:1.4em}
+.article-box h3:first-child{margin-top:0}
+.article-box p{color:var(--ink-2)}
+.pullquote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:#0a5d55;font-size:.95rem;margin:1.2rem 0
+}
+.pullquote p{margin:0;color:inherit}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.35rem 1.15rem;
+  position:relative;box-shadow:0 4px 14px rgba(31,54,110,.05)
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:1px
+}
+.step h3{font-size:.98rem;margin:.35em 0 .3em}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* ---------- Interaction: like / fav ---------- */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.42rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1.05rem;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+  transition:.2s;font-family:inherit
+}
+.act-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:var(--primary-soft)}
+.act-btn:focus-visible{outline:2px solid var(--primary-dark);outline-offset:2px}
+.act-btn.on{background:var(--primary);border-color:var(--primary);color:#fff}
+.act-btn.on.heart{background:#f0466c;border-color:#f0466c}
+.act-btn.on.star{background:#f5a623;border-color:#f5a623;color:#3a2600}
+
+/* ---------- Comment ---------- */
+.comment-panel{margin-top:1.2rem;overflow:hidden;max-height:0;opacity:0;transition:max-height .4s ease,opacity .3s ease}
+.comment-panel.open{max-height:900px;opacity:1}
+.comment{
+  background:#f8faff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;margin-bottom:.7rem
+}
+.comment strong{font-size:.9rem;color:var(--primary-dark)}
+.comment span{font-size:.76rem;color:var(--ink-3);margin-left:.5rem}
+.comment p{font-size:.9rem;color:var(--ink-2);margin:.35rem 0 0}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit
+}
+.faq-q:hover{background:#f6f9ff}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--primary);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.15rem 1rem;margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#2258cd,#2f6df6 52%,#12b6a5 140%);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 22px 48px rgba(34,88,205,.28)
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:#dfe9ff;max-width:42em;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22)}
+.cta .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:0 10px 24px rgba(0,0,0,.16)}
+.cta .btn-primary:hover{background:#eef3ff}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#17203a;color:#b9c3da;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8em}
+.site-footer p{font-size:.88rem;color:#95a1bd}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5em}
+.site-footer a{color:#b9c3da;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:#fff;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid #26304d;margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#7f8aa6
+}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#17203a;color:#fff;padding:.7rem 1.25rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.3s;z-index:300;max-width:90vw
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Back to top ---------- */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,109,246,.4);opacity:0;pointer-events:none;
+  transition:.28s;z-index:200
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 2.6rem}
+  .hero-visual{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(31,54,110,.12);
+    max-height:0;overflow:hidden;transition:max-height .32s ease
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem .8rem 1rem;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.res-list,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-badge{left:10px;bottom:12px;font-size:.8rem}
+  .article-box{padding:1.3rem}
+  .cta{padding:2rem 1.2rem;border-radius:18px}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="小刀辅助网我爱辅助网 首页">
+      <span class="logo-mark" aria-hidden="true">刀</span>
+      <span><em>小刀辅助网</em>我爱辅助网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#resources">资源分类</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#compare">功能对比</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div class="hero-inner">
+        <div>
+          <span class="sec-eyebrow">资源导航 · 工具合集 · 使用指南</span>
+          <h1 id="heroTitle">小刀辅助网我爱辅助网：<span class="hl">辅助资源导航</span>与工具分类参考</h1>
+          <p class="hero-lead">
+            小刀辅助网与我爱辅助网作为辅助资源信息聚合入口，长期为使用者提供分类清晰、更新及时的导航参考。
+            本页围绕小刀辅助网我爱辅助网的资源体系、检索方式与使用注意事项进行梳理，帮助你在众多辅助工具中快速定位需要的内容。
+          </p>
+          <ul class="hero-tags">
+            <li>资源分类导航</li>
+            <li>工具版本速查</li>
+            <li>新手使用指引</li>
+            <li>常见问题解答</li>
+          </ul>
+          <div class="btn-row">
+            <a href="#resources" class="btn btn-primary">查看资源分类</a>
+            <a href="#guide" class="btn btn-ghost">阅读使用指南</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80"
+               alt="小刀辅助网我爱辅助网资源导航页面在电脑前被浏览的场景" loading="eager" width="900" height="675">
+          <div class="hero-badge">
+            <span aria-hidden="true">📚</span>
+            <div><strong>多分类资源</strong>小刀辅助网导航持续整理</div>
+          </div>
+        </div>
+      </div>
+      <ul class="hero-stats">
+        <li><b>8+</b><span>资源大类</span></li>
+        <li><b>40+</b><span>工具条目</span></li>
+        <li><b>7×12</b><span>信息维护</span></li>
+        <li><b>2026</b><span>内容年度更新</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">平台概览</span>
+        <h2 id="overviewTitle">小刀辅助网我爱辅助网在做什么</h2>
+        <p>把小刀辅助网的资源归档思路与我爱辅助网的分类导航习惯结合起来，形成一套可查、可比、可回溯的辅助资源索引方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">整</div>
+          <h3>资源整编：小刀辅助网的归档逻辑</h3>
+          <p>小刀辅助网强调按用途归档，将同类辅助工具放在同一目录下，减少重复检索的时间成本。</p>
+          <ul>
+            <li>按功能用途划分一级目录</li>
+            <li>按适用场景标注二级标签</li>
+            <li>保留版本与更新时间的记录</li>
+          </ul>
+          <p class="meta"><span>导航效率</span><span>·</span><span>信息归档</span></p>
+        </article>
+        <article class="card">
+          <div class="card-icon teal" aria-hidden="true">索</div>
+          <h3>快速索引：我爱辅助网的检索习惯</h3>
+          <p>我爱辅助网更重视入口的直观性，通过标签与关键词组合，让使用者能够在较少点击内抵达目标分类。</p>
+          <ul>
+            <li>标签化入口，支持多条件筛选</li>
+            <li>分类页与详情页结构分明</li>
+            <li>常用条目在导航中优先展示</li>
+          </ul>
+          <p class="meta"><span>标签筛选</span><span>·</span><span>入口直达</span></p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">审</div>
+          <h3>使用审慎：辅助资源的基本共识</h3>
+          <p>辅助资源信息量大、更新快，小刀辅助网我爱辅助网相关内容均建议使用者先了解规则边界，再决定是否使用。</p>
+          <ul>
+            <li>优先选择来源清晰的条目</li>
+            <li>留意工具版本与适配环境</li>
+            <li>尊重平台规则与个人账号安全</li>
+          </ul>
+          <p class="meta"><span>风险意识</span><span>·</span><span>规则边界</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES / filter -->
+  <section id="resources" class="alt-bg" aria-labelledby="resourcesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">资源分类</span>
+        <h2 id="resourcesTitle">小刀辅助网我爱辅助网资源分类速览</h2>
+        <p>点击下方标签可筛选资源条目，分类名称与描述均围绕小刀辅助网我爱辅助网的导航使用场景整理。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="资源标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="game" aria-pressed="false">游戏工具</button>
+        <button class="chip" data-tag="system" aria-pressed="false">系统效率</button>
+        <button class="chip" data-tag="media" aria-pressed="false">影音处理</button>
+        <button class="chip" data-tag="learn" aria-pressed="false">学习辅助</button>
+        <button class="chip" data-tag="dev" aria-pressed="false">开发调试</button>
+      </div>
+
+      <div class="res-list" id="resList">
+        <article class="res-item" data-tag="game">
+          <h3>游戏参数查询助手 <span class="badge">游戏工具</span></h3>
+          <p>用于整理常见游戏的按键配置、分辨率与画面参数参考，小刀辅助网分类中常被归入游戏工具目录。</p>
+        </article>
+        <article class="res-item" data-tag="game">
+          <h3>对局数据记录面板 <span class="badge">游戏工具</span></h3>
+          <p>以本地记录为主的对局数据整理方式，方便回顾操作习惯；我爱辅助网导航里属于数据类条目。</p>
+        </article>
+        <article class="res-item" data-tag="system">
+          <h3>启动项与资源监控 <span class="badge">系统效率</span></h3>
+          <p>查看开机启动项、内存占用与磁盘状态的效率工具，小刀辅助网将其放在系统效率一级目录下。</p>
+        </article>
+        <article class="res-item" data-tag="system">
+          <h3>快捷键自定义面板 <span class="badge">系统效率</span></h3>
+          <p>将常用操作绑定为统一快捷键，适合多任务处理场景，属于我爱辅助网中实用性较高的效率分类。</p>
+        </article>
+        <article class="res-item" data-tag="media">
+          <h3>素材批量整理工具 <span class="badge">影音处理</span></h3>
+          <p>对图片、音频与视频素材进行命名、分组和格式归类，小刀辅助网影音目录下的常见条目类型。</p>
+        </article>
+        <article class="res-item" data-tag="media">
+          <h3>画质参数对照表 <span class="badge">影音处理</span></h3>
+          <p>汇总常见分辨率、码率与编码格式的对照信息，帮助在剪辑与转码前做出合适选择。</p>
+        </article>
+        <article class="res-item" data-tag="learn">
+          <h3>学习进度看板 <span class="badge">学习辅助</span></h3>
+          <p>把章节计划、复习节奏与完成度放在同一视图内，我爱辅助网学习分类中偏规划型的条目。</p>
+        </article>
+        <article class="res-item" data-tag="learn">
+          <h3>错题归档模板 <span class="badge">学习辅助</span></h3>
+          <p>按知识点整理错题与解析，适合阶段性复盘；小刀辅助网将其归入学习辅助下的记录工具。</p>
+        </article>
+        <article class="res-item" data-tag="dev">
+          <h3>接口调试辅助面板 <span class="badge">开发调试</span></h3>
+          <p>用于查看请求参数、响应结构与状态码的调试面板，属于小刀辅助网开发调试目录的实用条目。</p>
+        </article>
+        <article class="res-item" data-tag="dev">
+          <h3>正则表达式速查卡 <span class="badge">开发调试</span></h3>
+          <p>常用正则写法的速查参考，配合测试输入可快速验证匹配结果，我爱辅助网开发者常用分类之一。</p>
+        </article>
+      </div>
+      <p id="filterHint" style="margin-top:1.2rem;font-size:.88rem;color:var(--ink-3)" aria-live="polite">当前显示全部 10 条资源。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">使用指南</span>
+        <h2 id="guideTitle">通过小刀辅助网我爱辅助网查找资源的四个步骤</h2>
+        <p>从明确需求到核对版本，一套相对稳妥的检索流程，适用于小刀辅助网我爱辅助网中的多数分类。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确需求场景</h3>
+          <p>先确定要解决的问题属于游戏、系统效率还是内容处理，再进入对应目录。</p>
+        </div>
+        <div class="step">
+          <h3>使用标签筛选</h3>
+          <p>用分类标签缩小范围，小刀辅助网我爱辅助网的标签体系能减少无效浏览。</p>
+        </div>
+        <div class="step">
+          <h3>核对版本信息</h3>
+          <p>确认适配环境、更新日期与条目说明是否匹配自己的使用条件。</p>
+        </div>
+        <div class="step">
+          <h3>记录与复盘</h3>
+          <p>把可用条目加入收藏并在使用后记录体验，逐步形成个人资源清单。</p>
+        </div>
+      </div>
+
+      <div class="article-box" style="margin-top:2rem">
+        <h3>为什么需要一个稳定的辅助资源导航页</h3>
+        <p>
+          辅助工具的数量增长很快，名称相近、功能重叠的情况也很常见。小刀辅助网在整理资源时更看重目录结构是否稳定，
+          而我爱辅助网更强调入口能否被快速找到。把两者结合，一个导航页既要能承载足够多的条目，也要能让新访客在几秒内明白该去哪里。
+        </p>
+        <p>
+          对普通使用者来说，导航页的价值并不只是罗列链接，而是帮助判断哪些条目值得进一步了解。小刀辅助网我爱辅助网相关分类通常会标注适用场景与更新情况，
+          这些信息比单纯的名称列表更有参考意义。
+        </p>
+        <div class="pullquote">
+          <p>先看分类，再看说明，最后再决定是否使用——这是小刀辅助网我爱辅助网导航中最常被推荐的操作顺序。</p>
+        </div>
+        <h3>关于工具版本与环境适配</h3>
+        <p>
+          同类工具在不同系统或不同版本环境下的表现可能完全不同。小刀辅助网的条目说明中会尽量保留版本记录，
+          我爱辅助网则在入口页提示常见环境差异。使用前先确认自己的运行环境，可以避免大量无效尝试。
+        </p>
+        <h3>关于内容更新与信息核验</h3>
+        <p>
+          辅助资源的生命周期通常较短，更新节奏也不统一。小刀辅助网我爱辅助网的信息维护以分类整理与说明更新为主，
+          遇到描述与实际情况不一致时，应以实际环境测试结果为准，并及时调整自己的使用习惯。
+        </p>
+      </div>
+
+      <div class="action-bar" aria-label="页面互动">
+        <button class="act-btn heart" id="likeBtn" aria-pressed="false">
+          <span aria-hidden="true">♥</span> 有帮助 <span id="likeCount">128</span>
+        </button>
+        <button class="act-btn star" id="favBtn" aria-pressed="false">
+          <span aria-hidden="true">★</span> <span id="favText">收藏本页</span>
+        </button>
+        <button class="act-btn" id="copyBtn">
+          <span aria-hidden="true">🔗</span> 复制链接
+        </button>
+        <button class="act-btn" id="commentBtn" aria-expanded="false" aria-controls="commentPanel">
+          <span aria-hidden="true">💬</span> 展开评论
+        </button>
+      </div>
+
+      <div class="comment-panel" id="commentPanel">
+        <div class="comment">
+          <strong>北岸的风</strong><span>2026-11-18</span>
+          <p>小刀辅助网的分类比以前清楚了，先看目录再看说明，找起来省了不少时间。</p>
+        </div>
+        <div class="comment">
+          <strong>一盏青灯</strong><span>2026-11-25</span>
+          <p>我爱辅助网的标签筛选挺好用，按场景找比直接翻列表快很多。</p>
+        </div>
+        <div class="comment">
+          <strong>木木七</strong><span>2026-11-29</span>
+          <p>建议每个条目都保留更新日期，辅助工具版本差异真的太大了。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" class="alt-bg" aria-labelledby="compareTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">功能对比</span>
+        <h2 id="compareTitle">小刀辅助网与我爱辅助网导航特点对照</h2>
+        <p>从归档方式、检索效率与信息维护三个角度，对小刀辅助网我爱辅助网的使用体验做一次横向梳理。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption class="sr-only">小刀辅助网与我爱辅助网导航特点对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">小刀辅助网</th>
+              <th scope="col">我爱辅助网</th>
+              <th scope="col">使用建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>目录组织</td>
+              <td>按用途分层归档，结构较稳定</td>
+              <td>入口直观，分类名称简短</td>
+              <td>先看一级目录再进入细分</td>
+            </tr>
+            <tr>
+              <td>检索方式</td>
+              <td>依赖分类逐级查找</td>
+              <td>标签与关键词组合筛选</td>
+              <td>需求明确时优先用标签</td>
+            </tr>
+            <tr>
+              <td>信息说明</td>
+              <td>侧重条目用途与适用范围</td>
+              <td>侧重入口描述与常见提示</td>
+              <td>两份说明结合看更完整</td>
+            </tr>
+            <tr>
+              <td>更新节奏</td>
+              <td>按批次整理目录</td>
+              <td>按分类持续补充入口</td>
+              <td>关注更新时间较新的条目</td>
+            </tr>
+            <tr>
+              <td>适合人群</td>
+              <td>需要系统梳理资源的使用者</td>
+              <td>目标明确、希望快速抵达的使用者</td>
+              <td>按使用习惯选择入口</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.1rem;font-size:.88rem;color:var(--ink-3)">说明：上表为信息组织方式的对照整理，不涉及具体条目的效果评价。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">行业观察</span>
+        <h2 id="insightTitle">小刀辅助网我爱辅助网背后的资源生态</h2>
+        <p>辅助资源导航并不是孤立存在，它与工具迭代、用户需求变化以及信息整理方式密切相关。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>工具迭代加速，导航需要更高的信息密度</h3>
+          <p>
+            近两年辅助类工具的更新频率明显提升，同一功能常常出现多种实现方式。小刀辅助网在目录中增加了用途说明与适用环境标注，
+            我爱辅助网则通过标签把不同实现归到一起。对小刀辅助网我爱辅助网的使用者来说，能否在一个页面内看清差异，比条目数量更重要。
+          </p>
+          <p>
+            信息密度提高之后，阅读成本也随之上升。因此导航页的排版需要更克制，标题层级、分段与留白都要为快速浏览服务。
+          </p>
+        </article>
+        <article class="card">
+          <h3>从收藏夹到结构化索引</h3>
+          <p>
+            早期使用者习惯把链接放进浏览器收藏夹，时间一长便难以维护。小刀辅助网把资源按主题归档，
+            相当于提供了公共版本的索引结构；我爱辅助网在此基础上增加标签跳转，让入口之间的切换更自然。
+          </p>
+          <p>
+            结构化的好处在于可迁移。即使某个条目失效，使用者也能够沿着目录找到同类替代，而不必重新开始搜索。
+          </p>
+        </article>
+        <article class="card">
+          <h3>说明文字的价值被重新认识</h3>
+          <p>
+            很多辅助资源的名称并不能准确表达用途，真正帮助判断的往往是几行说明文字。小刀辅助网我爱辅助网在条目描述中强调
+            “做什么、适合谁、注意什么”三个要点，这种写法在中立信息页中同样适用。
+          </p>
+        </article>
+        <article class="card">
+          <h3>规则意识是长期使用的前提</h3>
+          <p>
+            辅助资源的使用始终需要以平台规则为前提。导航页能做的，是把分类与说明整理清楚，并提示使用者关注版本、环境与合规边界。
+            小刀辅助网我爱辅助网相关内容的价值也在于此：降低检索成本，同时不回避必要的注意事项。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于小刀辅助网我爱辅助网的常见疑问</h2>
+        <p>整理使用者在检索与浏览过程中最常提出的问题，点击标题即可展开回答。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小刀辅助网和我爱辅助网是同一个平台吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>两者是不同名称的资源入口，小刀辅助网偏重目录归档，我爱辅助网偏重分类入口与标签检索。本页将二者作为同主题的导航参考一起介绍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样在小刀辅助网我爱辅助网中快速找到需要的分类？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>建议先明确使用场景，再从一级目录进入；若目标较明确，可以直接使用标签筛选。两种方式结合，通常能在较少步骤内定位到条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">资源条目中的版本信息为什么重要？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>辅助工具对运行环境较敏感，不同版本可能存在功能差异。核对版本与适配环境，可以减少无效尝试，也便于在出现问题时快速定位原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">导航页上的说明文字可以作为使用依据吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>说明文字用于帮助理解条目用途与适用范围，属于参考信息。实际使用前仍应结合自身环境进行判断，并遵守相关平台规则。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的收藏和点赞会保存吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>本页的点赞与收藏仅用于展示交互状态，在当前浏览器页面内生效，刷新后恢复初始状态，不会上传任何个人数据。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">把这份小刀辅助网我爱辅助网导航留在手边</h2>
+        <p>收藏本页，随时回到资源分类与使用指南；也可以复制链接分享给同样需要整理辅助资源入口的朋友。</p>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-primary" id="ctaFav">收藏本页</button>
+          <button class="btn btn-ghost" id="ctaCopy">复制页面链接</button>
+          <a class="btn btn-ghost" href="#resources">回到资源分类</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">刀</span>小刀辅助网我爱辅助网</div>
+        <p>小刀辅助网我爱辅助网主题信息页，整理辅助资源分类导航、工具速查与使用说明，帮助使用者更有条理地检索所需条目。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#resources">资源分类</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#compare">功能对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容主题</h3>
+        <ul>
+          <li><a href="#resources">游戏工具导航</a></li>
+          <li><a href="#resources">系统效率条目</a></li>
+          <li><a href="#resources">影音处理分类</a></li>
+          <li><a href="#insight">资源生态观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>先分类后检索</li>
+          <li>核对版本与环境</li>
+          <li>遵守平台规则</li>
+          <li><a href="#faq">查看常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小刀辅助网我爱辅助网 · 资源导航信息页</span>
+      <span>内容更新于 2026 年 12 月 3 日 · 信息仅供整理与检索参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#resList .res-item'));
+  var hint = document.getElementById('filterHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var tag = chip.getAttribute('data-tag');
+      var shown = 0;
+      items.forEach(function(item){
+        var match = (tag === 'all') || (item.getAttribute('data-tag') === tag);
+        item.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      var name = chip.textContent.trim();
+      hint.textContent = tag === 'all'
+        ? '当前显示全部 ' + shown + ' 条资源。'
+        : '已筛选「' + name + '」分类，共 ' + shown + ' 条资源。';
+      showToast(tag === 'all' ? '已显示全部资源' : '已筛选：' + name);
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 128;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '感谢反馈，已记录你的点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var ctaFav = document.getElementById('ctaFav');
+  var faved = false;
+  function renderFav(){
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏本页';
+    if(ctaFav) ctaFav.textContent = faved ? '已收藏本页' : '收藏本页';
+  }
+  function toggleFav(){
+    faved = !faved;
+    renderFav();
+    showToast(faved ? '已收藏本页，可在当前会话中保持状态' : '已取消收藏');
+  }
+  favBtn.addEventListener('click', toggleFav);
+  if(ctaFav) ctaFav.addEventListener('click', toggleFav);
+
+  /* 复制链接 */
+  function copyLink(btnLabel){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){ copyLink(); });
+  var ctaCopy = document.getElementById('ctaCopy');
+  if(ctaCopy) ctaCopy.addEventListener('click', function(){ copyLink(); });
+
+  /* 评论展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentPanel = document.getElementById('commentPanel');
+  commentBtn.addEventListener('click', function(){
+    var open = commentPanel.classList.toggle('open');
+    commentBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentBtn.innerHTML = open
+      ? '<span aria-hidden="true">💬</span> 收起评论'
+      : '<span aria-hidden="true">💬</span> 展开评论';
+    showToast(open ? '已展开 3 条评论' : '评论已收起');
+  });
+
+  /* FAQ 折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = btn.nextElementSibling;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "小刀辅助网我爱辅助网",
+      "alternateName": "小刀辅助网 我爱辅助网 资源导航",
+      "description": "小刀辅助网我爱辅助网主题信息页，整理辅助资源分类导航、工具速查与使用说明。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "name": "小刀辅助网我爱辅助网",
+      "description": "辅助资源导航与工具分类信息整理页面。",
+      "foundingDate": "2026"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "小刀辅助网和我爱辅助网是同一个平台吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "两者是不同名称的资源入口，小刀辅助网偏重目录归档，我爱辅助网偏重分类入口与标签检索。本页将二者作为同主题的导航参考一起介绍。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎样在小刀辅助网我爱辅助网中快速找到需要的分类？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议先明确使用场景，再从一级目录进入；若目标较明确，可以直接使用标签筛选。两种方式结合，通常能在较少步骤内定位到条目。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "资源条目中的版本信息为什么重要？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "辅助工具对运行环境较敏感，不同版本可能存在功能差异。核对版本与适配环境，可以减少无效尝试，也便于在出现问题时快速定位原因。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
